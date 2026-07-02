@@ -1,0 +1,7 @@
+customtkinter
+requests
+google-genai
+ollama
+pyttsx3
+sympy
+colorama
